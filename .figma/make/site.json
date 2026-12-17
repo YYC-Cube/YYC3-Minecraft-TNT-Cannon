@@ -1,0 +1,10 @@
+{
+  "description": "Watch an animated Minecraft orbital TNT cannon launch, bringing explosive gameplay mechanics to life for players and fans.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
