@@ -20,6 +20,7 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/code_of_conduct-required-red)](CODE_OF_CONDUCT.md)
 [![Security Policy](https://img.shields.io/badge/security-policy-blueviolet)](SECURITY.md)
+[![Coverage](https://img.shields.io/badge/coverage-90%25-brightgreen)](./vitest.config.ts) <!-- yyc3:coverage-badge -->
 
 Orbital TNT Cannon 是一段 120 秒的 Minecraft 风格程序化 SVG 动画叙事短片：三玩家对决（Vale / Rune / Ash）从夜径遭遇战推进到轨道 TNT 空袭与弹坑余波，含 8 章节时间轴、对白字幕、逐块等距渲染与第一人称插页。React 19 + Vite 8 + Tailwind CSS 4，零图片资源、零网络请求。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
