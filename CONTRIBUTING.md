@@ -43,7 +43,7 @@ All checks must pass.
 - Follow the existing patterns: React 19 function components, TypeScript strict mode, Tailwind CSS 4 / 遵循现有模式
 - Respect `prefers-reduced-motion` in all new animation code / 所有新增动画代码须尊重 prefers-reduced-motion
 - Local-first: never add network uploads or tracking; data stays in the browser / 本地优先：禁止添加上传或追踪，数据留在浏览器内
-- Update `guidelines/` docs when changing the public kit API / 修改公开套件 API 时同步更新 guidelines 文档
+- Update `docs/YYC3-项目规范-设计指导.md` docs when changing the public kit API / 修改公开套件 API 时同步更新 guidelines 文档
 - Follow team standards in `docs/YYC3-团队通用-标规文档` / 遵循团队标规文档
 
 ## Reporting Bugs / 报告缺陷
