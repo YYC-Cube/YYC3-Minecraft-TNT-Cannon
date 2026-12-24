@@ -1,10 +1,15 @@
 {
-  "description": "Watch an animated Minecraft orbital TNT cannon launch, bringing explosive gameplay mechanics to life for players and fans.",
+  "description": "Minecraft 轨道 TNT 加农炮动画演示，还原爆炸玩法与视觉效果。",
   "robots": {
     "index": false
   },
   "accessibility": {
     "addBypassLinks": false,
     "ignoreReducedMotion": false
+  },
+  "title": "YYC³ 轨道 TNT 加农炮",
+  "language": "zh-CN",
+  "icons": {
+    "icon": "/yyc3-icons/favicon/favicon.ico"
   }
 }
